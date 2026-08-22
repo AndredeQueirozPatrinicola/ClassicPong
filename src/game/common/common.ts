@@ -1,4 +1,4 @@
-import { Vector2 } from "../../../../../packages/engines/src";
+import { Vector2 } from "../../andevengine/math/Vector2";
 
 
 export interface CollisionObject {
@@ -11,4 +11,3 @@ export interface CollisionObject {
     radius?: number;
     bounce: (object: CollisionObject) => void;
 }
-
